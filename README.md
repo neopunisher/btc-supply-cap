@@ -1,3 +1,5 @@
+![btc-supply-cap](.github/banner.png)
+
 # btc-supply-cap
 Lean 4 proof (no Mathlib) that Bitcoin's block subsidy, modeled on Bitcoin Core's GetBlockSubsidy, never reaches 21,000,000 BTC.
 - totalSupply_lt_MAX_MONEY: every prefix of the chain stays under MAX_MONEY.
