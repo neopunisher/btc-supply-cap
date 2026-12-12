@@ -1,0 +1,5 @@
+name = "btc-supply-cap"
+defaultTargets = ["BtcSupplyCap"]
+
+[[lean_lib]]
+name = "BtcSupplyCap"
