@@ -1,4 +1,4 @@
-name = "btc-supply-cap"
+name = "bitcoin-lean-formalization"
 defaultTargets = ["BtcSupplyCap"]
 
 [[lean_lib]]
